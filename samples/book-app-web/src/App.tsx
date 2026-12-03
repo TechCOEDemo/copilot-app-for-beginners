@@ -83,7 +83,7 @@ export default function App() {
         ) : (
           <div className="empty-state" role="status">
             <h2>No books match your current filters</h2>
-            <p>You can change the search term, genre, or reading status.</p>
+            <p>Try changing the search term, genre, or reading status to see more books.</p>
           </div>
         )}
       </section>
